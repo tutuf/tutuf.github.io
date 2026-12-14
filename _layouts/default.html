@@ -18,6 +18,11 @@
   {% include structured-data.html %}
   {% endif %}
   <link rel="alternate" type="text/markdown" title="Summary for AI tools" href="{{ '/llms.txt' | absolute_url }}">
+  {%- assign markdown_url = page.url | append: "index.md" %}
+  {%- assign markdown_version = site.pages | where: "url", markdown_url | first %}
+  {%- if markdown_version %}
+  <link rel="alternate" type="text/markdown" title="This page in Markdown" href="{{ markdown_url | absolute_url }}">
+  {%- endif %}
   <link href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}" rel="stylesheet">
   <!-- Privacy-friendly analytics by Plausible -->
   <script async src="https://plausible.io/js/pa-EK9ZHgzabPa3wNkD4pMto.js"></script>
