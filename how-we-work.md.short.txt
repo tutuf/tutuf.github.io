@@ -1,0 +1,6 @@
+---
+layout: markdown
+source: how-we-work.md
+permalink: /how-we-work.md
+sitemap: false
+---

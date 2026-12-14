@@ -1,0 +1,21 @@
+---
+layout: null
+sitemap: false
+---
+{%- comment -%}
+Every page of the site in one Markdown file, built from the pages' own sources
+in the order of llms.txt: home, then the footer menu.
+{%- endcomment -%}
+{%- assign urls = "/" | split: "," -%}
+{%- assign menu = site.data.menus.footer | sort: "weight" -%}
+{%- for item in menu %}{% assign urls = urls | push: item.url %}{% endfor -%}
+# {{ site.title }}: all pages
+
+> Every page of {{ site.url }} in Markdown, in one file. For a shorter overview, see {{ site.url }}/llms.txt.
+{%- for url in urls %}
+{%- assign source_page = site.pages | where: "url", url | first %}
+
+Page: {{ site.url }}{{ url }}
+
+{% include page-markdown.md source=source_page.path %}
+{% endfor %}

@@ -28,7 +28,7 @@ Facts about tutuf:
 
 ## Pages
 
-Every page below is also available as Markdown at its URL followed by `index.md`, for example {{ site.url }}/index.md.
+Every page below is also available as Markdown at its URL followed by `index.md`, for example {{ site.url }}/how-we-work/index.md, or with `.md` in place of the closing slash, for example {{ site.url }}/how-we-work.md. All pages together, in one file: {{ site.url }}/llms-full.txt.
 
 - [Home]({{ site.url }}/): The four situations where most of our work begins, the four answers (use, connect, build, remove), the stages of an engagement and who we work best with.
 {%- assign menu = site.data.menus.footer | sort: "weight" %}
