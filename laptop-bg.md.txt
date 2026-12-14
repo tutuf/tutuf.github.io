@@ -1,0 +1,5 @@
+---
+layout: markdown
+permalink: /work/laptop-bg/index.md
+sitemap: false
+---

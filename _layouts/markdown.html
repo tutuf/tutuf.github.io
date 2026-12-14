@@ -1,0 +1,12 @@
+---
+layout: null
+---
+{%- comment -%}
+The Markdown version of a page, served at its URL + index.md, and for inner
+pages also at its URL with ".md" in place of the closing slash.
+A stub named <source>.txt (e.g. team.md.txt) with this layout and the page's
+permalink + index.md reads the page's own source, so the two cannot drift.
+A stub for the second address names its source in front matter (source: team.md).
+{%- endcomment -%}
+{%- assign source = page.source | default: page.name | remove: ".txt" -%}
+{% include page-markdown.md source=source %}

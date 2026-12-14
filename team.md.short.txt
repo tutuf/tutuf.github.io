@@ -1,0 +1,6 @@
+---
+layout: markdown
+source: team.md
+permalink: /team.md
+sitemap: false
+---
